@@ -122,7 +122,7 @@
     var total = 0, got = 0;
     cats.forEach(function (c) { if (c.level === level) { total += c.cards.length; got += known(c); } });
     var lv = D.levels[level - 1];
-    var html = '<h1>German Flashcards</h1><p class="sub">The most common German words and phrases, one level at a time.</p>' +
+    var html = '<h1>Deutsch Steps</h1><p class="sub">The most common German words and phrases, one level at a time.</p>' +
       '<div class="levels" role="group" aria-label="Level">';
     D.levels.forEach(function (l) {
       html += '<button class="lvl" data-lv="' + l.id + '" aria-pressed="' + (l.id === level) + '"><small>Level ' + l.id + '</small>' + esc(l.name) + '</button>';

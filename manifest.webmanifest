@@ -1,6 +1,6 @@
 {
-  "name": "German Flashcards: Three Levels",
-  "short_name": "Deutsch Levels",
+  "name": "Deutsch Steps",
+  "short_name": "Deutsch Steps",
   "description": "English to German flashcards in three levels that work offline.",
   "start_url": "./",
   "scope": "./",
