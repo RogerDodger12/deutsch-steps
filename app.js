@@ -347,7 +347,7 @@
       if (s === "known" && status(card) === "known" && known(c) === c.cards.length) {
         var lvAll = cats.filter(function (x) { return x.level === c.level; }).every(function (x) { return known(x) === x.cards.length; });
         setTimeout(function () { celebrate(c.name, lvAll ? D.levels[c.level - 1].name : null, function () { go("#/c/" + ci); }); }, 250);
-      } else if (status(card)) setTimeout(advance, 250);
+      }
     }
     document.getElementById("learn").onclick = function () { mark("learning"); };
     document.getElementById("know").onclick = function () { mark("known"); };
